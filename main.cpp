@@ -2,17 +2,7 @@
 
 using namespace std;
 
-int main(int argc, string argv)
+int main(int argc, char argv[])
 {
-    if (argc)
-    {
-        cout << "Argc: " << argc;
-    }
-
-    if (argv.length() != 0)
-    {
-        cout << ", Argv: " << argv << endl;
-    }
-
     return 0;
 }
